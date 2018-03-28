@@ -11,7 +11,11 @@
 
 ## 文章编写
 
+### 文章规范
+
 文章整体结构可以参照：[文章规范](https://github.com/BeesAndroid/BeesAndroid/wiki/%E6%96%87%E6%A1%A3%E8%A7%84%E8%8C%83)
+
+### 文章目录
 
 👉 注：文章与图片要放在对应的目录下，并以当前模块名来命名。
 
@@ -24,3 +28,12 @@
 
 <img src="https://github.com/BeesAndroid/BeesAndroid/raw/master/art/art_catalog.png" width="500"/>
 
+### 绘图规范
+
+绘图工具一律采用OmniGraffle。
+
+>流程图、类图、时序图、系统架构图等各种图例采用OmniGraffle来绘制，Visio也比较好用，可惜Mac下没有。
+
+[OmniGraffle](http://xclient.info/s/omnigraffle.html?t=c9ed67f2304886c055051d955e56f9c6919c1419)
+
+<img src="https://github.com/BeesAndroid/BeesAndroid/raw/master/art/OmniGraffle.png"/>
