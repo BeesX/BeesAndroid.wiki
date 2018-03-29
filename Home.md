@@ -38,6 +38,6 @@
 
 <img src="https://github.com/BeesAndroid/BeesAndroid/raw/master/art/OmniGraffle.png"/>
 
-UML类图、序列图、架构图都有标准模板：
+UML类图、序列图、架构图在art目录下都有标准模板：
 
 <img src="https://github.com/BeesAndroid/BeesAndroid/raw/master/art/standard_graffle.png"/>
