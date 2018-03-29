@@ -37,3 +37,7 @@
 [OmniGraffle](http://xclient.info/s/omnigraffle.html?t=c9ed67f2304886c055051d955e56f9c6919c1419)
 
 <img src="https://github.com/BeesAndroid/BeesAndroid/raw/master/art/OmniGraffle.png"/>
+
+UML类图、序列图、架构图都有标准模板：
+
+<img src="https://github.com/BeesAndroid/BeesAndroid/raw/master/art/standard_graffle.png"/>
